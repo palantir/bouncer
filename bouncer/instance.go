@@ -114,7 +114,7 @@ func isInstanceOld(asgInst *at.Instance, ec2Inst *et.Instance, asgLCName *string
 
 		log.WithFields(log.Fields{
 			"InstanceID": *asgInst.InstanceId,
-		}).Debug("Instance marked as old because the ASG has neither LC or LT, it must be being transitioned")
+		}).Debug("Instance marked as old because the ASG has neither LC nor LT, it must be being transitioned")
 
 		return true
 	}
