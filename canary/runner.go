@@ -41,7 +41,7 @@ func NewRunner(ctx context.Context, opts *bouncer.RunnerOpts) (*Runner, error) {
 	return &r, nil
 }
 
-// ValidatePrereqs checks that the batch runner is safe to proceed
+// ValidatePrereqs checks that the canary runner is safe to proceed
 func (r *Runner) ValidatePrereqs(ctx context.Context) error {
 	asgSet, err := r.NewASGSet(ctx)
 	if err != nil {

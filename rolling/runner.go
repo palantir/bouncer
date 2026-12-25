@@ -47,7 +47,7 @@ func (r *Runner) killBestOldInstance(ctx context.Context, asgSet *bouncer.ASGSet
 	return errors.Wrap(err, "error killing instance")
 }
 
-// ValidatePrereqs checks that the batch runner is safe to proceed
+// ValidatePrereqs checks that the rolling runner is safe to proceed
 func (r *Runner) ValidatePrereqs(ctx context.Context) error {
 	asgSet, err := r.NewASGSet(ctx)
 	if err != nil {
